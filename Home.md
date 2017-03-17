@@ -63,8 +63,11 @@ We have organized enemies in tables for each map although some of them are repea
 |<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgX1lyXzZORlUtYTg" width="150">|Mobile turret|2|500|City, Castle|
 |<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgMjdtaHZVcGs3ZnM" width="150">|Mine Boss Stage 1|140|8000|-|
 |<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgSGZtNExIMEdfT00" width="150">|Mine Boss Stage 2|469|15000|-|
+
 [[Go Top|Design]]
+
 ####City Map
+
 | Image  | Name | Hit points | Points | Also appears in |
 | ------------- | ------------- | ------------- | ------------- |------------- |
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvS2Z0NDZzcG1TUHM" width="150">|Balloon|20|500|Castle, Mine, Sea, Forest|
@@ -81,8 +84,11 @@ We have organized enemies in tables for each map although some of them are repea
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvM2FOQWdDMXllQ2M" width="150">|Anti aircraft v.6|150|1000|-|
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvcEtwTzUwai0xQ0k" width="150">|The Trump Robots|116 each|6000 each|-|
 |<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgWEhkbWZkZVltZVk" width="150">|City Boss|300|10000|-|
+
 [[Go Top|Design]]
+
 ####Forest Map
+
 | Image  | Name | Hit points | Points | Also appears in |
 | ------------- | ------------- | ------------- | ------------- |------------- |
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvWVJ5cklYa2xDNVE" width="150">|Balloon|20|500|City, Mine, Sea, Castle|
@@ -94,8 +100,11 @@ We have organized enemies in tables for each map although some of them are repea
 |<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgSXpua1lMRVZ6NEE" width="150">|Robot|88|4000|City, Castle|
 |<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgTDJmendUWER3YkE" width="150">|Forest Boss Stage 1|120|4500|-|
 |<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgcmd6ZThORzdYdXM" width="150">|Forest Boss Stage 2|245|16000|-|
+
 [[Go Top|Design]]
+
 ####Sea Map
+
 | Image  | Name | Hit points | Points | Also appears in |
 | ------------- | ------------- | ------------- | ------------- |------------- |
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvaDBCX1hwU0wydG8" width="150">|Balloon|20|500|City, Castle, Mine, Forest|
@@ -112,8 +121,11 @@ We have organized enemies in tables for each map although some of them are repea
 |<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgVVFyY0loY1p4ZGs" width="150">|Sea Boss Stage 1.1|165|5000|-|
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvekhqeTR6Z3p6Ulk" width="150">|Sea Boss Stage 1.2|275|10000|-|
 |<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgb3hGeTNWRWdFWDA" width="150">|Sea Boss Stage 2|370|10000|-|
+
 [[Go Top|Design]]
+
 ####Castle Map
+
 | Image  | Name | Hit points | Points | Also appears in |
 | ------------- | ------------- | ------------- | ------------- |------------- |
 |<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgZ0VQTWhkUU84RVE" width="150">|Balloon|20|500|City, Mine, Sea, Forest|
@@ -128,8 +140,11 @@ We have organized enemies in tables for each map although some of them are repea
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvQy15UnpoR2ZvbTg" width="150">|Vase|12|0|-|
 |<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgWGkxSW5Hd3E5cUE" width="150">|Castle Boss Stage 1|396|0|-|
 |<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgOV9CMG1JWjJWUG8" width="150">|Fort Boss Stage 2|347|25000|-|
+
 [[Go Top|Design]]
+
 ####Temple Ruin Map
+
 | Image  | Name | Hit points | Points |
 | ------------- | ------------- | ------------- | ------------- |
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvTzdFd2N6Vk9BbGc" width="150">|Atler Statue|Unknown|Unknown|
@@ -143,8 +158,11 @@ We have organized enemies in tables for each map although some of them are repea
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvNUdNWktCSU9xSTA" width="150">|Temple Ruin Boss Small Clone|Unknown|7000|
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvR1BoZUpSLTgtUmM" width="150">|Temple Ruin Boss Stage 2|Unknown|10000|
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvN0dJcFh2TlJuM2s" width="150">|Temple Ruin Boss Projectile|20|500|
+
 [[Go Top|Design]]
+
 ####Dragon Temple Map
+
 | Image  | Name | Hit points | Points |
 | ------------- | ------------- | ------------- | ------------- |
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvMklVcW1rRHVWdDA" width="150">|Antiaircraft v.12|Unknown|Unknown|
@@ -166,8 +184,11 @@ We have organized enemies in tables for each map although some of them are repea
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvOUpYTXBvUmtGM2M" width="150">|Skull Projectiles|Unknown|Unknown|
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvS3d0VTVULWoxRlU" width="150">|Dragon Temple Boss Stage 2 (Tanookie Form)|Unknown|12000|
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvOHJuWkI4OWtTdjQ" width="150">|Dragon Temple Boss Stage 3|Unknown|10000|
+
 [[Go Top|Design]]
+
 ####Atler's Temple Map
+
 | Image  | Name | Hit points | Points |
 | ------------- | ------------- | ------------- | ------------- |
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvV0kxTlo4Y3BUczg" width="150">|Spiked Ball|4|500|
@@ -183,6 +204,7 @@ We have organized enemies in tables for each map although some of them are repea
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvSmxFb0lSUFA3eEU" width="150">|Electric Spiked Ball|Unknown|Unknown|
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvUnNxOWQwbDAzSXc" width="150">|Summoned Pillar|Unknown|Unknown|
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvSDVkQzdMVkZSRUU" width="150">|Fairy|Unknown|Unknown|
+
 [[Go Top|Design]]
 
 ##Items
