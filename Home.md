@@ -1,4 +1,4 @@
-##Index
+## Index
 
 1. [[Characters|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Design#characters]]  
 2. [[Narrative Structure|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Design#narrative-structure]]
