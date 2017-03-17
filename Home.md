@@ -51,9 +51,10 @@ To analyse enemy's hit points we used Marion with the shot level 1.
 As said in gameplay part, bosses suicide after some time(40 seconds), so it is impossible for us to check the hit points of some bosses in ruins map with a shot at level 1 due to their high hp. We set their hit points as Unknown. 
 We have organized enemies in tables for each map although some of them are repeated.
 ####Mine Map
+
 | Image  | Name | Hit points | Points | Also appears in |
 | ------------- | ------------- | ------------- | ------------- |------------- |
-<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgLWNCX3Q3UGYwR1k" width="150">
+|<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgLWNCX3Q3UGYwR1k" width="150">|Balloon|5|500|City, Catse, Sea, Forest|
 |<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgM3V0THk2cXJ6d2c" width="150">|Drone|1|200|City, Castle|
 |<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgR3BBOW85X3BfWFE" width="150">|Falling Drone v.1|1|500|City, Sea|
 |<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgWTJka25nVnI5dFE" width="150">|Flying machine|90|5000|-|
