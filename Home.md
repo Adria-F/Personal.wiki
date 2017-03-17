@@ -2,8 +2,8 @@
 
 1. [[Characters|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Design#characters]]
 2. [[Narrative Structure|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Design#narrative-structure]]
- - [[Single-Player Wishes|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Design#single-player-wishes]]
- - [[Two-Player Wishes|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Design#two-player-wishes]]
+- [[Single-Player Wishes|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Design#single-player-wishes]]
+- [[Two-Player Wishes|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Design#two-player-wishes]]
 3. [[Level Analysis:|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Design#level-analysis]]
  - [[Enemies|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Design#enemies]]
   I. [[Mine Map|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Design#mine-map]]
