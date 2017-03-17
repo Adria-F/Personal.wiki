@@ -18,8 +18,7 @@
 4. [[Gameplay|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Design#gameplay]]  
 5. [[Controls|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Design#controls]]
 
-##Characters
-
+## Characters
 | Character | Information |
 | --------- | ------------- |
 |![ashe_profile](https://drive.google.com/uc?id=0B1RZt-weSJJhdkdBQ2JtZllXWGM)|Ash (アッシュ): A 28-year-old German man with a jet pack on his back, who in some of the scenes between battles is discovered to be an inventor, and when two players choose Marion and Ash as cooperative partners, he takes an unhealthy interest in her. Voiced by Ryōtarō Okiayu. 
